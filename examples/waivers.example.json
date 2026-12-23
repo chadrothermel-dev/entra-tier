@@ -1,0 +1,11 @@
+{
+  "waivers": [
+    {
+      "ruleId": "ET-TIER0-STANDING",
+      "resourceId": "role/ra-03",
+      "owner": "secops@contoso.com",
+      "reason": "Temporary standing Application Admin during SSO migration (CAB-4120).",
+      "expiresOn": "2027-06-01T00:00:00Z"
+    }
+  ]
+}

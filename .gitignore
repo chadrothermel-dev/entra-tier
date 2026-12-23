@@ -1,0 +1,10 @@
+entratier-output/
+*-report.html
+*-report.json
+*-findings.csv
+*-summary.md
+*.sarif
+remediate-tier-draft.ps1
+.DS_Store
+Thumbs.db
+.vscode/

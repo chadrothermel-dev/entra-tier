@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "description": "Attack-path-oriented Enterprise Access Model (EAM) tier definitions for Entra ID roles and Microsoft Graph application permissions.",
+  "entraRoles": {
+    "Global Administrator": "Tier0",
+    "Privileged Role Administrator": "Tier0",
+    "Privileged Authentication Administrator": "Tier0",
+    "Application Administrator": "Tier0",
+    "Cloud Application Administrator": "Tier0",
+    "Hybrid Identity Administrator": "Tier0",
+    "Security Administrator": "Tier1",
+    "Exchange Administrator": "Tier1",
+    "SharePoint Administrator": "Tier1",
+    "User Administrator": "Tier1",
+    "Intune Administrator": "Tier1",
+    "Helpdesk Administrator": "Tier2",
+    "Reports Reader": "Tier2",
+    "Global Reader": "Tier2"
+  },
+  "graphAppPermissions": {
+    "RoleManagement.ReadWrite.Directory": "Tier0",
+    "Directory.ReadWrite.All": "Tier0",
+    "AppRoleAssignment.ReadWrite.All": "Tier0",
+    "Application.ReadWrite.All": "Tier0",
+    "Policy.ReadWrite.ConditionalAccess": "Tier0",
+    "User.ReadWrite.All": "Tier1",
+    "Group.ReadWrite.All": "Tier1",
+    "Mail.Read": "Tier1",
+    "Files.Read.All": "Tier1",
+    "AuditLog.Read.All": "Tier2",
+    "User.Read.All": "Tier2"
+  }
+}
